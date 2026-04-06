@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Administrador | CotizApp</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">&lt;/&gt;</div>
+    <span class="brand">CotizApp Admin</span>
+    <a class="admin-link" href="#" id="btn-logout">Salir</a>
+    <a class="admin-link" href="/cotizaciones.html">Cotizaciones</a>
+    <a class="admin-link" href="/">Inicio</a>
+  </header>
+
+  <main class="admin-wrap">
+    <h1>Usuarios registrados</h1>
+    <p class="subtitle">Lista de correos que han enviado cotizaciones.</p>
+
+    <p id="admin-err" class="err hidden"></p>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Email</th>
+          <th>Cotizaciones</th>
+          <th>Última cotización</th>
+          <th>Registro</th>
+        </tr>
+      </thead>
+      <tbody id="users-body"></tbody>
+    </table>
+  </main>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CotizApp — Software a la medida</title>
+  <meta name="description" content="Desarrollo web, apps y sistemas. Cotiza en línea con asistente y seguimiento profesional." />
+  <script>!function(){var k='cotizapp-theme',t=localStorage.getItem(k);if(t==='dark')document.documentElement.setAttribute('data-theme','dark');else if(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}();</script>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/theme.js"></script>
+</head>
+<body class="landing-body">
+  <header class="landing-header">
+    <a href="/" class="logo-link" aria-label="Inicio">
+      <div class="logo">&lt;/&gt;</div>
+    </a>
+    <span class="brand">CotizApp</span>
+    <nav class="landing-nav">
+      <a href="/cotizar.html">Cotizador</a>
+      <a href="/cotizaciones.html">Seguimiento</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema"></button>
+    </nav>
+  </header>
+
+  <section class="landing-hero">
+    <div class="landing-hero-media" aria-hidden="true">
+      <img
+        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1400&q=80&auto=format&fit=crop"
+        alt=""
+        width="1400"
+        height="900"
+        loading="eager"
+      />
+    </div>
+    <div class="landing-hero-inner">
+      <p class="landing-kicker">Desarrollo de software</p>
+      <h1 class="landing-title">Ideas que viven en <span class="accent">internet</span></h1>
+      <p class="landing-lead">
+        Sitios web, apps y sistemas a la medida. Cotiza en minutos y recibe un estimado claro en MXN.
+      </p>
+      <div class="landing-cta">
+        <a class="btn btn-primary" href="/cotizar.html">Ir al cotizador</a>
+        <a class="btn btn-ghost landing-cta-secondary" href="#video">Ver video</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="landing-main">
+    <section class="landing-section">
+      <h2>Por qué CotizApp</h2>
+      <p class="landing-section-intro">
+        Un flujo guiado, estimaciones transparentes y un asistente que explica qué implica construir software.
+      </p>
+      <div class="landing-grid-3">
+        <article class="landing-card">
+          <img
+            src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&q=80&auto=format&fit=crop"
+            alt="Equipo colaborando"
+            width="800"
+            height="520"
+            loading="lazy"
+          />
+          <h3>Equipo y claridad</h3>
+          <p>Define alcance por pasos: tipo de proyecto, funcionalidades y plazo.</p>
+        </article>
+        <article class="landing-card">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80&auto=format&fit=crop"
+            alt="Panel y métricas"
+            width="800"
+            height="520"
+            loading="lazy"
+          />
+          <h3>Estimado al instante</h3>
+          <p>Obtén un monto de referencia y guarda la cotización para darle seguimiento.</p>
+        </article>
+        <article class="landing-card">
+          <img
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80&auto=format&fit=crop"
+            alt="Reunión de producto"
+            width="800"
+            height="520"
+            loading="lazy"
+          />
+          <h3>Chat y WhatsApp</h3>
+          <p>Pregunta al asistente sobre desarrollo y contacta por WhatsApp cuando quieras.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-section landing-section-alt" id="video">
+      <h2>Qué implica desarrollar software</h2>
+      <p class="landing-section-intro">
+        Video de referencia (YouTube) sobre desarrollo web moderno. Úsalo como contexto; tu cotización sigue siendo en la app.
+      </p>
+      <div class="landing-video-wrap">
+        <iframe
+          title="Introducción al desarrollo web"
+          src="https://www.youtube.com/embed/Ke90Tje7VS0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+      <p class="landing-caption">
+        Clip de ejemplo en MP4 (CDN público):
+      </p>
+      <video class="landing-video-mp4" controls playsinline preload="metadata" poster="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80">
+        <source src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+    <section class="landing-section">
+      <h2>Listo para cotizar</h2>
+      <p class="landing-section-intro">Pasa al cotizador y completa el asistente en cuatro pasos.</p>
+      <div class="landing-cta landing-cta-center">
+        <a class="btn btn-primary" href="/cotizar.html">Abrir cotizador</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <span>CotizApp</span>
+    <a href="/cotizar.html">Cotizador</a>
+    <a href="/login.html?next=/cotizaciones.html">Acceso equipo</a>
+  </footer>
+
+  <script type="module" src="js/landing.js"></script>
+</body>
+</html>

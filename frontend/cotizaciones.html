@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seguimiento de cotizaciones | CotizApp</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">&lt;/&gt;</div>
+    <span class="brand">CotizApp · Seguimiento</span>
+    <a class="admin-link" href="#" id="btn-logout">Salir</a>
+    <a class="admin-link" href="/admin.html">Usuarios</a>
+    <a class="admin-link" href="/">Inicio</a>
+  </header>
+
+  <main class="admin-wrap">
+    <h1>Cotizaciones guardadas</h1>
+    <p class="subtitle">Actualiza estado y notas de seguimiento.</p>
+
+    <p id="quotes-err" class="err hidden"></p>
+
+    <div class="table-scroll">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Correo</th>
+            <th>Proyecto</th>
+            <th>Total</th>
+            <th>Estado</th>
+            <th>Próximo seguimiento</th>
+            <th>Notas</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="quotes-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script type="module" src="js/cotizaciones.js"></script>
+</body>
+</html>

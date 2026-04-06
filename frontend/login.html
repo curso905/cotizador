@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acceso | CotizApp</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">&lt;/&gt;</div>
+    <span class="brand">CotizApp</span>
+    <a class="admin-link" href="/">Inicio</a>
+  </header>
+
+  <main class="admin-wrap" style="max-width:420px">
+    <h1>Acceso de equipo</h1>
+    <p class="subtitle">Área no pública. Inicia sesión para continuar.</p>
+
+    <form id="login-form" class="login-card">
+      <label class="field">
+        <span>Correo</span>
+        <input id="email" type="email" autocomplete="username" required />
+      </label>
+      <label class="field">
+        <span>Contraseña</span>
+        <input id="password" type="password" autocomplete="current-password" required />
+      </label>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Entrar</button>
+      <p id="login-err" class="err hidden"></p>
+    </form>
+  </main>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>
